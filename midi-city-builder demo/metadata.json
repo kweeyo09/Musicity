@@ -1,0 +1,5 @@
+{
+  "name": "MIDI City Builder",
+  "description": "An interactive generative city builder using Web MIDI, Three.js, and Tone.js. Play chords on a MIDI keyboard to generate buildings.",
+  "requestFramePermissions": []
+}
